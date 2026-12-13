@@ -2,7 +2,6 @@
 layout: default
 title: ARM Corrections
 ---
-{% include mathjax.html %}
 # ARM Corrections
 
 *Updated 2026-11-27*
